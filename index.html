@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Desarrollo Web Estático | Páginas Rápidas para Negocios</title>
+    <meta
+      name="description"
+      content="Sitios web ultra rápidos, seguros y sin costos de mantenimiento para pequeños negocios y profesionales."
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- Navegación -->
+    <header class="navbar">
+      <div class="container nav-container">
+        <a href="#" class="logo">MiNegocioWeb</a>
+        <nav class="nav-links">
+          <a href="#servicios">Servicios</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#ventajas">Ventajas</a>
+          <a href="#contacto" class="btn btn-nav">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-content">
+        <h1>Sitios web ultra rápidos y sin pagos mensuales de servidor</h1>
+        <p>
+          Diseño páginas web estáticas optimizadas para cargar en menos de un
+          segundo y conseguir más clientes directos por WhatsApp.
+        </p>
+        <div class="hero-buttons">
+          <a href="#proyectos" class="btn btn-primary">Ver Proyectos</a>
+          <a
+            href="https://wa.me/593999999999?text=Hola,%20me%20interesa%20una%20página%20web"
+            target="_blank"
+            class="btn btn-whatsapp"
+            >Contactar por WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="section">
+      <div class="container">
+        <h2 class="section-title">Servicios que ofrezco</h2>
+        <div class="grid cards-grid">
+          <article class="card">
+            <div class="card-icon">🚀</div>
+            <h3>Landing Pages de Venta</h3>
+            <p>
+              Páginas de alta conversión enfocadas en un producto o servicio
+              específico, listas para recibir tráfico y convertir ventas.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🏪</div>
+            <h3>Webs para Negocios Locales</h3>
+            <p>
+              Sitios institucionales con tus servicios, horarios, catálogo
+              básico, ubicación en mapa y botón directo a contacto.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">⚡</div>
+            <h3>Optimización y Rediseño</h3>
+            <p>
+              Migración de sitios lentos a webs estáticas modernas para reducir
+              tiempos de carga y eliminar la dependencia de servidores caros.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyectos / Demos -->
+    <section id="proyectos" class="section bg-alt">
+      <div class="container">
+        <h2 class="section-title">Trabajos y Demos</h2>
+        <div class="grid projects-grid">
+          <article class="project-card">
+            <img
+              src="img/proyectos/demo-1.webp"
+              alt="Captura de pantalla de demo de restaurante"
+              loading="lazy"
+            />
+            <div class="project-info">
+              <h3>Menú Digital para Restaurante</h3>
+              <p>
+                Catálogo web liviano con carga instantánea y pedidos procesados
+                directamente hacia WhatsApp.
+              </p>
+              <a href="#" target="_blank" class="project-link"
+                >Ver Demo en Vivo &rarr;</a
+              >
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img
+              src="img/proyectos/demo-2.webp"
+              alt="Captura de pantalla de demo de ferretería"
+              loading="lazy"
+            />
+            <div class="project-info">
+              <h3>Catálogo Web de Servicios</h3>
+              <p>
+                Sitio corporativo optimizado para motores de búsqueda con mapa
+                interactivo y formulario de cotización.
+              </p>
+              <a href="#" target="_blank" class="project-link"
+                >Ver Demo en Vivo &rarr;</a
+              >
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Por qué web estática -->
+    <section id="ventajas" class="section">
+      <div class="container">
+        <h2 class="section-title">¿Por qué conviene una web estática?</h2>
+        <div class="grid features-grid">
+          <div class="feature-item">
+            <h4>⚡ Carga Instantánea</h4>
+            <p>
+              Al no consultar bases de datos, las páginas responden al instante
+              incluso con conexiones móviles lentas.
+            </p>
+          </div>
+          <div class="feature-item">
+            <h4>🛡️ Máxima Seguridad</h4>
+            <p>
+              Sin paneles de administración vulnerables ni bases de datos
+              expuestas a inyecciones o hackeos.
+            </p>
+          </div>
+          <div class="feature-item">
+            <h4>💰 Mantenimiento $0</h4>
+            <p>
+              No requiere actualizaciones de plugins ni pagos mensuales de
+              hosting complejo. Solo tu dominio anual.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="section bg-alt">
+      <div class="container contact-container">
+        <h2 class="section-title">¿Tienes un proyecto en mente?</h2>
+        <p>
+          Hablemos directamente para definir la mejor opción para tu negocio.
+        </p>
+
+        <!-- Contacto -->
+        <section id="contacto" class="section bg-alt">
+          <div class="container contact-container">
+            <h2 class="section-title">¿Tienes un proyecto en mente?</h2>
+            <p>
+              Hablemos directamente para definir la mejor opción para tu
+              negocio.
+            </p>
+
+            <!-- Formulario configurado para enviar a tu Worker de Cloudflare -->
+            <form id="contact-form" class="contact-form">
+              <div class="form-group">
+                <label for="name">Nombre</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  required
+                  placeholder="Tu nombre o empresa"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Correo electrónico</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  placeholder="tu@correo.com"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="message">Mensaje</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  required
+                  placeholder="Cuéntame brevemente qué necesitas..."
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                id="submit-btn"
+                class="btn btn-primary btn-block"
+              >
+                Enviar Consulta
+              </button>
+
+              <!-- Elemento para mostrar el estado del envío -->
+              <p
+                id="form-status"
+                style="margin-top: 1rem; font-weight: 500; text-align: center"
+              ></p>
+            </form>
+          </div>
+        </section>
+
+        <!-- JavaScript Vanilla para conectar con tu Worker -->
+        <script>
+          const form = document.getElementById("contact-form");
+          const statusMsg = document.getElementById("form-status");
+          const submitBtn = document.getElementById("submit-btn");
+
+          // Reemplaza esta URL con la que te asigne Cloudflare Workers al desplegar tu mini backend
+          const WORKER_URL = "https://tu-worker.tu-usuario.workers.dev";
+
+          form.addEventListener("submit", async (e) => {
+            e.preventDefault();
+
+            submitBtn.disabled = true;
+            submitBtn.textContent = "Enviando...";
+            statusMsg.textContent = "";
+
+            const formData = {
+              name: document.getElementById("name").value,
+              email: document.getElementById("email").value,
+              message: document.getElementById("message").value,
+            };
+
+            try {
+              const response = await fetch(WORKER_URL, {
+                method: "POST",
+                headers: {
+                  "Content-Type": "application/json",
+                },
+                body: JSON.stringify(formData),
+              });
+
+              const result = await response.json();
+
+              if (response.ok) {
+                statusMsg.style.color = "#10b981"; // Verde éxito
+                statusMsg.textContent =
+                  "¡Mensaje enviado con éxito! Me pondré en contacto pronto.";
+                form.reset();
+              } else {
+                statusMsg.style.color = "#ef4444"; // Rojo error
+                statusMsg.textContent =
+                  "Error: " + (result.error || "No se pudo enviar el mensaje.");
+              }
+            } catch (error) {
+              statusMsg.style.color = "#ef4444";
+              statusMsg.textContent =
+                "Error de conexión con el servidor. Inténtalo de nuevo.";
+            } finally {
+              submitBtn.disabled = false;
+              submitBtn.textContent = "Enviar Consulta";
+            }
+          });
+        </script>
+      </div>
+    </section>
+
+    <!-- Botón Flotante de WhatsApp -->
+    <a
+      href="https://wa.me/593999999999?text=Hola,%20quisiera%20consultar%20por%20un%20sitio%20web"
+      class="float-whatsapp"
+      target="_blank"
+      aria-label="Contactar por WhatsApp"
+    >
+      💬
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 MiNegocioWeb. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

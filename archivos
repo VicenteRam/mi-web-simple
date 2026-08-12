@@ -1,0 +1,138 @@
+.:
+total 36
+-rw-r--r-- 1 razz razz     0 ago 12 14:18 archivos
+drwxr-xr-x 2 razz razz  4096 ago 12 11:52 css
+drwxr-xr-x 3 razz razz  4096 ago 12 11:55 img
+-rw-r--r-- 1 razz razz 10289 ago 12 14:05 index.html
+drwxr-xr-x 2 razz razz  4096 ago 12 14:08 js
+drwxr-xr-x 7 razz razz  4096 ago 12 14:00 node_modules
+-rw-r--r-- 1 razz razz    52 ago 12 14:00 package.json
+-rw-r--r-- 1 razz razz  2079 ago 12 14:00 package-lock.json
+
+./css:
+total 8
+-rw-r--r-- 1 razz razz 5185 ago 12 11:52 styles.css
+
+./img:
+total 4
+drwxr-xr-x 2 razz razz 4096 ago 12 12:02 proyectos
+
+./img/proyectos:
+total 1324
+-rw-r--r-- 1 razz razz 873517 ago 12 12:02 demo-1.webp
+-rw-r--r-- 1 razz razz 476280 ago 12 11:57 demo-2.webp
+
+./js:
+total 12
+-rw-r--r-- 1 razz razz 1527 ago 12 14:00 contacto.js
+-rw-r--r-- 1 razz razz  213 ago 12 11:46 main.js
+-rw-r--r-- 1 razz razz 2409 ago 12 14:02 worker.js
+
+./node_modules:
+total 20
+drwxr-xr-x 2 razz razz 4096 ago 12 14:00 fast-sha256
+drwxr-xr-x 4 razz razz 4096 ago 12 14:00 postal-mime
+drwxr-xr-x 3 razz razz 4096 ago 12 14:00 resend
+drwxr-xr-x 3 razz razz 4096 ago 12 14:00 @stablelib
+drwxr-xr-x 3 razz razz 4096 ago 12 14:00 standardwebhooks
+
+./node_modules/fast-sha256:
+total 40
+-rw-r--r-- 1 razz razz  1210 ago 12 14:00 LICENSE
+-rw-r--r-- 1 razz razz  1047 ago 12 14:00 package.json
+-rw-r--r-- 1 razz razz  2640 ago 12 14:00 README.md
+-rw-r--r-- 1 razz razz  1290 ago 12 14:00 sha256.d.ts
+-rw-r--r-- 1 razz razz 14722 ago 12 14:00 sha256.js
+-rw-r--r-- 1 razz razz  6337 ago 12 14:00 sha256.min.js
+
+./node_modules/postal-mime:
+total 48
+-rw-r--r-- 1 razz razz 12105 ago 12 14:00 CHANGELOG.md
+drwxr-xr-x 2 razz razz  4096 ago 12 14:00 dist
+-rw-r--r-- 1 razz razz   935 ago 12 14:00 LICENSE.txt
+-rw-r--r-- 1 razz razz  1637 ago 12 14:00 package.json
+-rw-r--r-- 1 razz razz  2120 ago 12 14:00 postal-mime.d.ts
+-rw-r--r-- 1 razz razz 13165 ago 12 14:00 README.md
+drwxr-xr-x 2 razz razz  4096 ago 12 14:00 src
+
+./node_modules/postal-mime/dist:
+total 144
+-rw-r--r-- 1 razz razz  9665 ago 12 14:00 address-parser.cjs
+-rw-r--r-- 1 razz razz  2778 ago 12 14:00 base64-decoder.cjs
+-rw-r--r-- 1 razz razz  2759 ago 12 14:00 base64-encoder.cjs
+-rw-r--r-- 1 razz razz  8629 ago 12 14:00 decode-strings.cjs
+-rw-r--r-- 1 razz razz 56586 ago 12 14:00 html-entities.cjs
+-rw-r--r-- 1 razz razz 11105 ago 12 14:00 mime-node.cjs
+-rw-r--r-- 1 razz razz  1928 ago 12 14:00 pass-through-decoder.cjs
+-rw-r--r-- 1 razz razz 18783 ago 12 14:00 postal-mime.cjs
+-rw-r--r-- 1 razz razz  4429 ago 12 14:00 qp-decoder.cjs
+-rw-r--r-- 1 razz razz 10822 ago 12 14:00 text-format.cjs
+
+./node_modules/postal-mime/src:
+total 156
+-rw-r--r-- 1 razz razz 12929 ago 12 14:00 address-parser.js
+-rw-r--r-- 1 razz razz  1330 ago 12 14:00 base64-decoder.js
+-rw-r--r-- 1 razz razz  3256 ago 12 14:00 base64-encoder.js
+-rw-r--r-- 1 razz razz  9750 ago 12 14:00 decode-strings.js
+-rw-r--r-- 1 razz razz 60555 ago 12 14:00 html-entities.js
+-rw-r--r-- 1 razz razz 12249 ago 12 14:00 mime-node.js
+-rw-r--r-- 1 razz razz    25 ago 12 14:00 package.json
+-rw-r--r-- 1 razz razz   459 ago 12 14:00 pass-through-decoder.js
+-rw-r--r-- 1 razz razz 20887 ago 12 14:00 postal-mime.js
+-rw-r--r-- 1 razz razz  3936 ago 12 14:00 qp-decoder.js
+-rw-r--r-- 1 razz razz 10252 ago 12 14:00 text-format.js
+
+./node_modules/resend:
+total 16
+drwxr-xr-x 2 razz razz 4096 ago 12 14:00 dist
+-rw-r--r-- 1 razz razz 1076 ago 12 14:00 LICENSE
+-rw-r--r-- 1 razz razz 2266 ago 12 14:00 package.json
+-rw-r--r-- 1 razz razz 3568 ago 12 14:00 readme.md
+
+./node_modules/resend/dist:
+total 256
+-rw-r--r-- 1 razz razz 40656 ago 12 14:00 index.cjs
+-rw-r--r-- 1 razz razz 88730 ago 12 14:00 index.d.cts
+-rw-r--r-- 1 razz razz 88730 ago 12 14:00 index.d.mts
+-rw-r--r-- 1 razz razz 39522 ago 12 14:00 index.mjs
+
+./node_modules/@stablelib:
+total 4
+drwxr-xr-x 3 razz razz 4096 ago 12 14:00 base64
+
+./node_modules/@stablelib/base64:
+total 36
+-rw-r--r-- 1 razz razz  876 ago 12 14:00 base64.bench.ts
+-rw-r--r-- 1 razz razz 2713 ago 12 14:00 base64.test.ts
+-rw-r--r-- 1 razz razz 9715 ago 12 14:00 base64.ts
+drwxr-xr-x 2 razz razz 4096 ago 12 14:00 lib
+-rw-r--r-- 1 razz razz 1110 ago 12 14:00 LICENSE
+-rw-r--r-- 1 razz razz  702 ago 12 14:00 package.json
+-rw-r--r-- 1 razz razz  610 ago 12 14:00 tsconfig.json
+
+./node_modules/@stablelib/base64/lib:
+total 52
+-rw-r--r-- 1 razz razz    11 ago 12 14:00 base64.bench.d.ts
+-rw-r--r-- 1 razz razz  1162 ago 12 14:00 base64.bench.js
+-rw-r--r-- 1 razz razz   929 ago 12 14:00 base64.bench.js.map
+-rw-r--r-- 1 razz razz  1235 ago 12 14:00 base64.d.ts
+-rw-r--r-- 1 razz razz 10907 ago 12 14:00 base64.js
+-rw-r--r-- 1 razz razz  9779 ago 12 14:00 base64.js.map
+-rw-r--r-- 1 razz razz    11 ago 12 14:00 base64.test.d.ts
+-rw-r--r-- 1 razz razz  2836 ago 12 14:00 base64.test.js
+-rw-r--r-- 1 razz razz  3456 ago 12 14:00 base64.test.js.map
+
+./node_modules/standardwebhooks:
+total 12
+drwxr-xr-x 2 razz razz 4096 ago 12 14:00 dist
+-rw-r--r-- 1 razz razz 1411 ago 12 14:00 package.json
+-rw-r--r-- 1 razz razz  485 ago 12 14:00 README.md
+
+./node_modules/standardwebhooks/dist:
+total 28
+-rw-r--r-- 1 razz razz  808 ago 12 14:00 index.d.ts
+-rw-r--r-- 1 razz razz 4281 ago 12 14:00 index.js
+-rw-r--r-- 1 razz razz 3800 ago 12 14:00 index.js.map
+-rw-r--r-- 1 razz razz  148 ago 12 14:00 timing_safe_equal.d.ts
+-rw-r--r-- 1 razz razz  841 ago 12 14:00 timing_safe_equal.js
+-rw-r--r-- 1 razz razz 1135 ago 12 14:00 timing_safe_equal.js.map
